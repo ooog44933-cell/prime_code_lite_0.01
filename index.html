@@ -1228,8 +1228,8 @@ const ADMIN_PASS = 'prime2024';
 const THEMES = ['dark', 'gray'];
 const THEME_ICONS = { dark: '◐', gray: '◑' };
 
-const SPHERES = ['sport', 'study', 'money', 'business'];
-const SPHERE_NAMES = { sport: 'SPORT', study: 'STUDY', money: 'MONEY', business: 'BUSINESS' };
+const SPHERES = ['sport', 'study', 'money', 'hobby'];
+const SPHERE_NAMES = { sport: 'SPORT', study: 'STUDY', money: 'MONEY', hobby: 'HOBBY' };
 const MONTHS_RU = ['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
 const MONTHS_FULL = ['ЯНВАРЬ','ФЕВРАЛЬ','МАРТ','АПРЕЛЬ','МАЙ','ИЮНЬ','ИЮЛЬ','АВГУСТ','СЕНТЯБРЬ','ОКТЯБРЬ','НОЯБРЬ','ДЕКАБРЬ'];
 
@@ -1299,7 +1299,7 @@ function escapeHtml(s) {
 function daysInMonth(y, m) { return new Date(y, m + 1, 0).getDate(); }
 
 function dayData(key) {
-  if (!state.days[key]) state.days[key] = { sport: [], study: [], money: [], business: [] };
+  if (!state.days[key]) state.days[key] = { sport: [], study: [], money: [], hobby: [] };
   SPHERES.forEach(s => { if (!state.days[key][s]) state.days[key][s] = []; });
   return state.days[key];
 }
